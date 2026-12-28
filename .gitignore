@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+数据A集/
+数据B集/
+数据C集/
+*.png
+*.csv
+*.txt
+!references/*.md
+!README.md
+!LICENSE
